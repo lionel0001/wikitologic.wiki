@@ -15,11 +15,11 @@ https://www.wikidata.org/wiki/Wikidata:List_of_properties/Summary_table
 Complete list  
 https://www.wikidata.org/wiki/Wikidata:List_of_properties/all
 
-## Wikidata queries
-One example – Open the link, this is self-explanatory. Check the examples
+## Wikidata queries, linked data, SPARQL, etc.
+One example – Open the link, this is self-explanatory. Check the examples. You can save the results of the query as a JSON.
 https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%20%3FlinkTo%20%7B%0A%20%20wd%3AQ5%20wdt%3AP279*%20%3Fitem%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP279%20%3FlinkTo%20%7D%0A%20%20SERVICE%20wikibase%3Alabel%20%7Bbd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%0A%7D  
-You can save the results of the query as a JSON
 
+Exploring linked data  
 https://github.com/wikimedia/wikidata-query-rdf/blob/master/docs/exploring-linked-data.md
 
 
