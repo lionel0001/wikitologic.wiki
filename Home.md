@@ -5,14 +5,14 @@ Some useful requests to get started
 Get all the sections within an article  
 https://en.wikipedia.org/w/api.php?action=parse&page=annecy&prop=sections
 
-Get parsed text + internal links within a specific section
+Get parsed text + internal links within a specific section  
 https://en.wikipedia.org/w/api.php?action=parse&page=annecy&prop=links|text&section=0
 
-Get all the external links within an article
+Get all the external links within an article  
 https://en.wikipedia.org/w/api.php?action=parse&page=annecy&prop=externallinks
 
-Get the wikibase_item of an article
-https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&titles=Annecy
+Get the wikibase_item of an article  
+https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&titles=Annecy  
 https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&titles=Annecy&formatversion=2
 
 
