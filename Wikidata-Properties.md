@@ -28,7 +28,7 @@ https://github.com/wikimedia/wikidata-query-rdf/blob/master/docs/exploring-linke
 Wikidata Graph Builder  
 https://angryloki.github.io/wikidata-graph-builder/
 
-Wikidata Generic tree
+Wikidata Generic tree  
 https://tools.wmflabs.org/wikidata-todo/tree.html
 
 Wikidata property browser  
