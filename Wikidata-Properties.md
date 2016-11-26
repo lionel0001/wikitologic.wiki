@@ -12,3 +12,6 @@ https://www.wikidata.org/wiki/Wikidata:List_of_properties/Summary_table
 
 Complete list  
 https://www.wikidata.org/wiki/Wikidata:List_of_properties/all
+
+Wikidata property browser  
+https://tools.wmflabs.org/hay/propbrowse/
