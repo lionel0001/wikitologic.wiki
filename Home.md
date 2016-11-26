@@ -1,10 +1,8 @@
 Some useful requests to get started
 
-==========
 ### Wikipedia
 
 Get all the sections within an article
-
 https://en.wikipedia.org/w/api.php?action=parse&page=annecy&prop=sections
 
 Get parsed text + internal links within a specific section
