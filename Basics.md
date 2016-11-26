@@ -1,4 +1,4 @@
-Some useful requests to get started
+Some useful requests to get started with the APIs
 
 ### Wikipedia
 
