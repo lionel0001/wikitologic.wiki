@@ -13,3 +13,5 @@ http://stackoverflow.com/questions/29811410/mediawiki-query-and-or-wikidataquery
 http://stackoverflow.com/questions/33156364/get-viaf-identifier-from-a-wikidata-item
 
 http://stackoverflow.com/questions/10196222/parse-json-string-from-wikimedia-using-jquery
+
+http://stackoverflow.com/questions/22235903/wikipedia-search-api-get-redirect-pageid
