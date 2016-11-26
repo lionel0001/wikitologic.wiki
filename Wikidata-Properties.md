@@ -13,8 +13,8 @@ https://www.wikidata.org/wiki/Wikidata:List_of_properties/Summary_table
 Complete list  
 https://www.wikidata.org/wiki/Wikidata:List_of_properties/all
 
-Wikidata property browser – A script to get a JSON file listing wikidata properties ids and their label in a given language   
-https://tools.wmflabs.org/hay/propbrowse/
+Wikidata property browser 
 
-wikidata-properties-dumper
+wikidata-properties-dumper – A script to get a JSON file listing wikidata properties ids and their label in a given language   
+https://tools.wmflabs.org/hay/propbrowse/
 https://github.com/maxlath/wikidata-properties-dumper
