@@ -17,6 +17,8 @@ https://www.wikidata.org/wiki/Wikidata:List_of_properties/all
 
 ## Wikidata queries, linked data, SPARQL, etc.
  
+Learning to use SPARQL  
+https://www.youtube.com/watch?v=1jHoUkj_mKw
 
 Check the examples. You can save the results of the query as a JSON.  
 
@@ -28,7 +30,6 @@ https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%20%7B%0A%20%20%3Fite
 
 Exploring linked data  
 https://github.com/wikimedia/wikidata-query-rdf/blob/master/docs/exploring-linked-data.md
-
 
 ## Helpful tools
 
