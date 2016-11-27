@@ -17,7 +17,7 @@ https://www.wikidata.org/wiki/Wikidata:List_of_properties/all
 
 ## Wikidata queries, linked data, SPARQL, etc.
  
-Learning to use SPARQL  
+Wikidata Sparql Query Tutorial
 https://www.youtube.com/watch?v=1jHoUkj_mKw
 
 Check the examples. You can save the results of the query as a JSON.  
