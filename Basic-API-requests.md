@@ -15,6 +15,9 @@ Get the wikibase_item of an article
 https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&titles=Annecy  
 https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&titles=Annecy&formatversion=2
 
+Get the size of an article
+https://en.wikipedia.org/w/api.php?action=query&titles=Albert%20Einstein&prop=revisions&rvprop=size
+
 
 ==========
 ### Wikidata
